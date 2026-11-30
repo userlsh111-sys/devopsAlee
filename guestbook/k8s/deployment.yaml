@@ -15,5 +15,5 @@ spec:
       containers:
         - name: web
           image: ghcr.io/userlsh111-sys/guestbook:v1
-          ports: 
+          ports:
             - containerPort: 5000

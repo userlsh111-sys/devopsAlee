@@ -29,3 +29,7 @@
         -동사: get(조회), describe(자세히 get), logs, exec(실행), run / create(만들기), delete  
         -옵션: -o wide(넓게 보기), -w(watch, 실시간), -A(모든), -n(특정), -l(label에 따라 고름)  
         -주의: pod는 delete해도 복구되지만 난수(get pod시 해시 다음으로 보임)가 달라짐. 즉, 데이터는 지워짐.  
+
+4. 이미지 다운로드 실패시(9주차 교안 50쪽):  
+    -minikube image load ghcr.io/내아이디/guestbook:v1  
+    -minikube node에 직접 이미지를 복사한다.  
