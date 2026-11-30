@@ -2,4 +2,12 @@ week04/backups
 week04/restore-check/
 
 week03/qwen-web
-guestbook
+
+
+#guestbook 내부 무시(디렉토리채 사라지진 않음.)
+/guestbook/*
+#예외로 포함
+!/guestbook/compose.yaml
+!/guestbook/compose.yaml.save
+!/guestbook/nginx.conf
+!/guestbook/k8s/
