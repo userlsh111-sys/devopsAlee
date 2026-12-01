@@ -5,11 +5,11 @@ week03/qwen-web
 
 
 #guestbook 내부 무시(디렉토리채 사라지진 않음.)
-/guestbook/*
+# /guestbook/*
 #예외로 포함
-!/guestbook/compose.yaml
-!/guestbook/compose.yaml.save
-!/guestbook/nginx.conf
-!/guestbook/k8s/
-!/guestbook/tests/
-!/guestbook/templates/
+# !/guestbook/compose.yaml
+# !/guestbook/compose.yaml.save
+# !/guestbook/nginx.conf
+# !/guestbook/k8s/
+# !/guestbook/tests/
+# !/guestbook/templates/
