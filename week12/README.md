@@ -14,3 +14,7 @@
     -runner: 실제로 돌아가는 서버  
         -runs-on: ubuntu-latest는 깃허브 쪽  
         -깃허브 액션은 run 줄을 실행시 0인지만 봄.  
+
+3. 깃헙의 보호 기능들  
+    -Branch Protection의 "Require status checks": 검사를 실패한 pr이 main에 merge되는 것을 막음.(통과 전까진 merge 비활성화.)  
+    -Actions 로그: 맨 아래에서부터 위로 올라가니, 첫 번째 오류 줄을 찾을 것.  
