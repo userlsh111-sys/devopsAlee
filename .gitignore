@@ -11,3 +11,5 @@ week03/qwen-web
 !/guestbook/compose.yaml.save
 !/guestbook/nginx.conf
 !/guestbook/k8s/
+!/guestbook/tests/
+!/guestbook/templates/
